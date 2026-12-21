@@ -1,0 +1,15 @@
+# Compiled binaries
+device
+*.out
+
+# Object files
+*.o
+
+# Debug files
+*.core
+core
+
+# Editor files
+.vscode/
+*.swp
+*~
