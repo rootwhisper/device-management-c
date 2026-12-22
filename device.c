@@ -51,3 +51,16 @@ device *find_device_by_id(device *devices, int count, int id){
 	}
 	return NULL;
 }
+
+device *find_device_by_name(device *devices, int count, const char *name){
+	int i;
+	for (i = 0 ; i < count; i++){
+		if (strcmp(devices[i].name, name) == 0) {
+			return &devices[i];
+		}
+		if (strcmp(devices[i].name, name) < 0) {
+			printf("Ein solches Gerät nicht verfügbar...");
+		}
+	}
+	return NULL;
+}

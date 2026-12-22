@@ -18,6 +18,7 @@ int main(void) {
 	
 	printf("\nSuche nach Inventarnummer 102:\n");
 	print_device(find_device_by_id(devices, 4, 102));
-	
+	printf("\nSuche nach Gerätename 'Labornetzteil':\n");
+	print_device(find_device_by_name(devices, 4, "Labornetzteil"));
     return 0;
 }
