@@ -41,3 +41,13 @@ void print_device(const device *device_ptr) {
 	
 	printf("\n");
 }
+
+device *find_device_by_id(device *devices, int count, int id){
+	int i;
+	for (i = 0 ; i < count; i++){
+		if (devices[i].id == id){
+			return &devices[i];
+		} 
+	}
+	return NULL;
+}

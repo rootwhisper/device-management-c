@@ -22,4 +22,6 @@ typedef struct {
 
 void print_device(const device *device_ptr);
 
+device *find_device_by_id(device *devices, int count, int id);
+
 #endif

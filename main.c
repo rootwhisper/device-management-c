@@ -15,6 +15,9 @@ int main(void) {
     for (int i = 0; i < 4; i++) {
         print_device(&devices[i]);
     }
-
+	
+	printf("\nSuche nach Inventarnummer 102:\n");
+	print_device(find_device_by_id(devices, 4, 102));
+	
     return 0;
 }
