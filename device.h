@@ -24,5 +24,6 @@ void print_device(const device *device_ptr);
 
 device *find_device_by_id(device *devices, int count, int id);
 device *find_device_by_name(device *devices, int count, const char *name);
+void set_device_status(device *device_ptr, devicestatus new_status);
 
 #endif

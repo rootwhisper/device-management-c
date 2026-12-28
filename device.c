@@ -64,3 +64,10 @@ device *find_device_by_name(device *devices, int count, const char *name){
 	}
 	return NULL;
 }
+
+void set_device_status(device *device_ptr, devicestatus new_status) {
+    if (device_ptr == NULL) {
+        return;
+    }
+    device_ptr->status = new_status;
+}

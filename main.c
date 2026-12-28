@@ -10,7 +10,7 @@ int main(void) {
         {104, "Handmultimeter",   DEVICE_MULTIMETER,   STATUS_DEFECT}
     };
 
-    printf("Alle Geräte:\n");
+    printf("\nAlle Geräte:\n");
 
     for (int i = 0; i < 4; i++) {
         print_device(&devices[i]);
@@ -18,7 +18,18 @@ int main(void) {
 	
 	printf("\nSuche nach Inventarnummer 102:\n");
 	print_device(find_device_by_id(devices, 4, 102));
+	
 	printf("\nSuche nach Gerätename 'Labornetzteil':\n");
 	print_device(find_device_by_name(devices, 4, "Labornetzteil"));
+	
+	printf("\nStatusänderung für Gerät 102:\n");
+	device *found_device = find_device_by_id(devices, 4, 102);
+	if (found_device != NULL) {
+		set_device_status(found_device, STATUS_AVAILABLE);
+		
+		printf("Neuer Gerätestatus: ");
+		print_device(found_device);
+}
+	
     return 0;
 }
